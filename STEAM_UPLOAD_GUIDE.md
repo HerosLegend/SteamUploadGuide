@@ -20,6 +20,21 @@ Ignore `simple_app_build.vdf` and `run_build.bat` — Valve's stock examples, no
 
 Delete the contents of `content\Windows\` and `content\Linux\`.
 
+```
+tools\ContentBuilder\
+├── builder\              steamcmd.exe lives here
+├── builder_linux\
+├── builder_osx\
+├── content\
+│   ├── Windows\          <- empty this in step 1
+│   └── Linux\            <- empty this in step 1
+├── output\
+├── scripts\              app and depot .vdf files
+└── run_build.bat
+```
+
+`Windows\` and `Linux\` are folders you make yourself — they are not part of the SDK download.
+
 All four apps share these folders. Leftover files from a previous build will ship.
 
 ## 2. Add the new builds
@@ -71,8 +86,10 @@ The depot VDFs map one folder to one depot and rarely need changes.
 From the `ContentBuilder` folder:
 
 ```
-builder\steamcmd.exe +login heros_legend_studios +run_app_build ..\scripts\app_Koitsugi.vdf +quit
+builder\steamcmd.exe +login your_steam_username +run_app_build ..\scripts\app_Koitsugi.vdf +quit
 ```
+
+Replace `your_steam_username` with your own Steamworks account name.
 
 Omit the password — steamcmd prompts for it and for a Steam Guard code. Being asked for
 Steam Guard after a gap is normal; the cached token expires.
