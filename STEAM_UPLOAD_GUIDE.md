@@ -20,6 +20,21 @@ Ignore `simple_app_build.vdf` and `run_build.bat` — Valve's stock examples, no
 
 Delete the contents of `content\Windows\` and `content\Linux\`.
 
+```
+tools\ContentBuilder\
+├── builder\              steamcmd.exe lives here
+├── builder_linux\
+├── builder_osx\
+├── content\
+│   ├── Windows\          <- empty this in step 1
+│   └── Linux\            <- empty this in step 1
+├── output\
+├── scripts\              app and depot .vdf files
+└── run_build.bat
+```
+
+`Windows\` and `Linux\` are folders you make yourself — they are not part of the SDK download.
+
 All four apps share these folders. Leftover files from a previous build will ship.
 
 ## 2. Add the new builds
