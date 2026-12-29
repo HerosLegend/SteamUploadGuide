@@ -71,8 +71,10 @@ The depot VDFs map one folder to one depot and rarely need changes.
 From the `ContentBuilder` folder:
 
 ```
-builder\steamcmd.exe +login heros_legend_studios +run_app_build ..\scripts\app_Koitsugi.vdf +quit
+builder\steamcmd.exe +login your_steam_username +run_app_build ..\scripts\app_Koitsugi.vdf +quit
 ```
+
+Replace `your_steam_username` with your own Steamworks account name.
 
 Omit the password — steamcmd prompts for it and for a Steam Guard code. Being asked for
 Steam Guard after a gap is normal; the cached token expires.
